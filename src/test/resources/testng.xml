@@ -1,4 +1,8 @@
 <!DOCTYPE suite SYSTEM "https://testng.org/testng-1.0.dtd">
-<suite name="Browser Automation Practice Suite" parallel="false">
- <test name="Eight Day Selenium Exercises"><packages><package name="com.practice.automation.day1"/><package name="com.practice.automation.day2"/><package name="com.practice.automation.day3"/><package name="com.practice.automation.day4"/><package name="com.practice.automation.day5"/><package name="com.practice.automation.day6"/><package name="com.practice.automation.day7"/><package name="com.practice.automation.day8"/></packages></test>
+<suite name="Browser Automation Test Suite" parallel="false">
+  <test name="End-to-End Browser Automation Tests">
+    <packages>
+      <package name="com.practice.automation.tests"/>
+    </packages>
+  </test>
 </suite>

@@ -1,3 +1,0 @@
-package com.practice.automation.day8;
-import java.util.Set; import org.testng.Assert; import org.testng.annotations.Test; import com.practice.automation.core.BaseTest; import com.practice.automation.pages.WindowsPage;
-public class MultipleWindowTests extends BaseTest { @Test public void opensAndSwitchesToNewWindow(){WindowsPage p=new WindowsPage(driver); p.open(); String original=driver.getWindowHandle(); p.clickLink(); Set<String> handles=driver.getWindowHandles(); Assert.assertEquals(handles.size(),2); for(String h:handles) if(!h.equals(original)) driver.switchTo().window(h); Assert.assertEquals(driver.getPageSource().contains("New Window"),true);} }

@@ -1,4 +1,4 @@
-package com.practice.automation.day1;
+package com.practice.automation.tests;
 import org.testng.Assert; import org.testng.annotations.Test; import com.practice.automation.core.BaseTest; import com.practice.automation.core.SiteConfig;
 public class NavigationTests extends BaseTest {
  @Test public void opensHomePage(){driver.get(SiteConfig.BASE_URL); Assert.assertTrue(driver.getTitle().contains("The Internet"));}

@@ -1,14 +1,14 @@
 # Learning Log
 
-Use this file to record what you personally practiced and any changes made after running the tests.
+Use this document to record your own observations after reviewing and running the consolidated browser automation suite.
 
-| Exercise | Concept | Personal notes |
+| Area | Concepts practiced | Personal notes |
 |---|---|---|
-| Day 1 | Browser navigation | Add notes after practice. |
-| Day 2 | Form authentication | Add notes after practice. |
-| Day 3 | Checkboxes and dynamic elements | Add notes after practice. |
-| Day 4 | XPath and CSS selectors | Add notes after practice. |
-| Day 5 | Select dropdowns | Add notes after practice. |
-| Day 6 | JavaScript alerts | Add notes after practice. |
-| Day 7 | Explicit waits and context menu | Add notes after practice. |
-| Day 8 | File upload and windows | Add notes after practice. |
+| Browser navigation | URLs, page titles, refresh and browser history | Add notes after practice |
+| Authentication | Login validation, error messages and logout | Add notes after practice |
+| Element interaction | Checkbox state and dynamic add/remove controls | Add notes after practice |
+| Locators | CSS selectors, XPath and element attributes | Add notes after practice |
+| Dropdowns | Selecting options by visible text and value | Add notes after practice |
+| JavaScript alerts | Accepting, dismissing and entering prompt text | Add notes after practice |
+| Dynamic content | Explicit waits and context-menu interactions | Add notes after practice |
+| Browser windows and uploads | File upload and switching between windows | Add notes after practice |

@@ -1,0 +1,3 @@
+package com.practice.automation.tests;
+import org.openqa.selenium.By; import org.openqa.selenium.interactions.Actions; import org.testng.Assert; import org.testng.annotations.Test; import com.practice.automation.core.BaseTest; import com.practice.automation.core.SiteConfig;
+public class ContextMenuTests extends BaseTest { @Test public void contextClickDisplaysAlert(){driver.get(SiteConfig.page("context_menu")); new Actions(driver).contextClick(driver.findElement(By.id("hot-spot"))).perform(); Assert.assertEquals(driver.switchTo().alert().getText(),"You selected a context menu"); driver.switchTo().alert().accept();} }

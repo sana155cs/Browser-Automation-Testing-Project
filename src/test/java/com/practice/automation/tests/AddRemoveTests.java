@@ -1,0 +1,3 @@
+package com.practice.automation.tests;
+import org.testng.Assert; import org.testng.annotations.Test; import com.practice.automation.core.BaseTest; import com.practice.automation.pages.AddRemovePage;
+public class AddRemoveTests extends BaseTest { @Test public void addElementCreatesDeleteButton(){AddRemovePage p=new AddRemovePage(driver); p.open(); p.add(); p.add(); Assert.assertEquals(p.deleteButtonCount(),2);} @Test public void deleteButtonCanBeRemoved(){AddRemovePage p=new AddRemovePage(driver); p.open(); p.add(); driver.findElement(org.openqa.selenium.By.className("added-manually")).click(); Assert.assertEquals(p.deleteButtonCount(),0);} }

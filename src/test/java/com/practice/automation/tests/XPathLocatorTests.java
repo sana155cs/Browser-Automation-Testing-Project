@@ -1,0 +1,3 @@
+package com.practice.automation.tests;
+import org.openqa.selenium.By; import org.testng.Assert; import org.testng.annotations.Test; import com.practice.automation.core.BaseTest; import com.practice.automation.core.SiteConfig;
+public class XPathLocatorTests extends BaseTest { @Test public void locateHeadingWithXPath(){driver.get(SiteConfig.page("login")); Assert.assertEquals(driver.findElement(By.xpath("//h2[normalize-space()='Login Page']")).getText(),"Login Page");} @Test public void locateSubmitButtonWithXPath(){driver.get(SiteConfig.page("login")); Assert.assertTrue(driver.findElement(By.xpath("//button[@type='submit']")).isDisplayed());} }
