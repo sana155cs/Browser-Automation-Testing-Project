@@ -1,0 +1,3 @@
+package com.practice.automation.pages;
+import org.openqa.selenium.By; import org.openqa.selenium.WebDriver; import com.practice.automation.core.SiteConfig;
+public class AlertsPage { private final WebDriver d; public AlertsPage(WebDriver d){this.d=d;} public void open(){d.get(SiteConfig.page("javascript_alerts"));} public void clickAlert(){d.findElement(By.xpath("//button[text()='Click for JS Alert']")).click();} public void clickConfirm(){d.findElement(By.xpath("//button[text()='Click for JS Confirm']")).click();} public void clickPrompt(){d.findElement(By.xpath("//button[text()='Click for JS Prompt']")).click();} public String result(){return d.findElement(By.id("result")).getText();} }

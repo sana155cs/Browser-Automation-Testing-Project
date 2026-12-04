@@ -1,0 +1,3 @@
+package com.practice.automation.day7;
+import org.openqa.selenium.By; import org.openqa.selenium.support.ui.ExpectedConditions; import org.openqa.selenium.support.ui.WebDriverWait; import java.time.Duration; import org.testng.Assert; import org.testng.annotations.Test; import com.practice.automation.core.BaseTest; import com.practice.automation.core.SiteConfig;
+public class DynamicLoadingVisibilityTests extends BaseTest { @Test public void hiddenElementAppearsAfterStart(){driver.get(SiteConfig.page("dynamic_loading/2")); driver.findElement(By.cssSelector("#start button")).click(); String text=new WebDriverWait(driver,Duration.ofSeconds(10)).until(ExpectedConditions.visibilityOfElementLocated(By.id("finish"))).getText(); Assert.assertEquals(text,"Hello World!");} }

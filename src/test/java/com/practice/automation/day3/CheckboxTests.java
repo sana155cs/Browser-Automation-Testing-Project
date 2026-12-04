@@ -1,0 +1,3 @@
+package com.practice.automation.day3;
+import java.util.List; import org.openqa.selenium.WebElement; import org.testng.Assert; import org.testng.annotations.Test; import com.practice.automation.core.BaseTest; import com.practice.automation.pages.CheckboxesPage;
+public class CheckboxTests extends BaseTest { @Test public void checkboxCanBeSelectedAndCleared(){CheckboxesPage p=new CheckboxesPage(driver); p.open(); List<WebElement> boxes=p.all(); Assert.assertEquals(boxes.size(),2); if(!boxes.get(0).isSelected()) boxes.get(0).click(); Assert.assertTrue(boxes.get(0).isSelected()); boxes.get(0).click(); Assert.assertFalse(boxes.get(0).isSelected());} }

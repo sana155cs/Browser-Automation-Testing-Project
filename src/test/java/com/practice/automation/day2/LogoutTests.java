@@ -1,0 +1,3 @@
+package com.practice.automation.day2;
+import org.openqa.selenium.By; import org.testng.Assert; import org.testng.annotations.Test; import com.practice.automation.core.BaseTest; import com.practice.automation.pages.LoginPage; import com.practice.automation.support.TestData;
+public class LogoutTests extends BaseTest { @Test public void logoutReturnsToLoginPage(){LoginPage p=new LoginPage(driver); p.open(); p.login(TestData.VALID_USERNAME,TestData.VALID_PASSWORD); driver.findElement(By.cssSelector("a.button.secondary.radius" )).click(); Assert.assertTrue(driver.getCurrentUrl().endsWith("/login"));} }
